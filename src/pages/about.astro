@@ -66,13 +66,15 @@ import Leetcode from "../icons/leetcode.astro";
           </li>
         </ul>
       </div>
-      <div class="max-w-[10rem] animate-fade-in">
+      <div class="w-28 h-28 sm:w-40 sm:h-40 shrink-0 animate-fade-in">
         <Image
-          class="w-full h-auto object-contain rounded-3xl shadow-[0px_0px_15px_-9px_#083344]"
-          width={120}
-          height={120}
-          src="/images/profile.png"
+          class="w-full h-full aspect-square object-cover rounded-full shadow-[0px_0px_15px_-9px_#083344]"
+          width={160}
+          height={160}
+          src="/images/profile.jpg"
           alt="profile"
+          loading="eager"
+          fetchpriority="high"
         />
       </div>
     </div>
